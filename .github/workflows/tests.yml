@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        php: ['8.2', '8.3', '8.4']
+        php: ['8.2', '8.3', '8.4', '8.5']
         laravel: ['12.*', '13.*']
         filament: ['4.*', '5.*']
         stability: [prefer-stable]
@@ -24,8 +24,8 @@ jobs:
             pest-plugin: '^3.0|^4.0'
           - laravel: '13.*'
             testbench: '11.*'
-            pest: '^4.0'
-            pest-plugin: '^4.0'
+            pest: '^4.0|^5.0'
+            pest-plugin: '^4.0|^5.0'
         exclude:
           # Laravel 13 requires PHP >= 8.3
           - laravel: '13.*'
